@@ -1,410 +1,219 @@
 # BLACK GLASS
-## Autonomous Security Research & Penetration Testing Platform
-### Project Definition and Product Vision
+## Next-Generation Multi-Agent Research Platform
+### Product Creation Brief
 
-You are being tasked with researching, designing and creating a complete software application called **Black Glass**.
+You are responsible for creating **Black Glass**, a substantially expanded and redesigned evolution of ARTEX.
 
-Black Glass is a substantially expanded, independently developed evolution of the architectural concept behind ARTEX, an autonomous penetration testing harness.
+Black Glass is an advanced multi-agent research and testing environment. Its purpose is to bring multiple AI agents, specialised tools, shared intelligence, investigation workflows and interactive visualisations into one cohesive application.
 
-This is not simply an AI chatbot with security tools attached. It is an interconnected, multi-agent security environment in which specialised AI agents collaborate, plan, investigate, analyse infrastructure, validate findings and communicate their discoveries through a unified operator workspace.
+The ambition is to take the core ideas behind ARTEX and turn them into a considerably more sophisticated, capable and visually impressive product.
 
-The objective is to create a fully realised Windows application, hosted through Docker, with a sophisticated visual interface and an intelligent multi-agent operating environment.
+This is a software creation task. The objective is the finished application, not an extended theoretical proposal.
 
-The finished product should be something that an operator can launch, configure, interact with and use as a complete security research and validation platform.
+## 1. THE PRODUCT
 
----
+Black Glass revolves around an intelligent group of collaborating AI agents.
 
-# 1. ARTEX RESEARCH
+The environment includes a primary agent, a planning agent and a configurable collection of specialised workers.
 
-The initial subject of investigation is ARTEX.
+Together, they operate within a shared project environment, receiving objectives, organising work, exchanging information, examining discoveries and developing a collective understanding of the task.
 
-Research what ARTEX actually is, how it operates, its architectural philosophy, its use of AI models, agent coordination, tools, harnesses, prompts and contextual environments.
+The operator interacts with the primary agent and oversees the entire environment.
 
-Understand the relationship between its planning agent, primary agent and worker agents, as well as how they collaborate to accomplish an operator-defined objective.
+The experience should feel like operating an intelligent research team rather than communicating with an ordinary chatbot.
 
-Examine how ARTEX manages tool access, agent context, information sharing, discoveries, infrastructure relationships and operator interaction.
+The system should support:
 
-The objective is to understand the underlying concept, identify its most valuable characteristics and establish how Black Glass can become a considerably more capable and sophisticated implementation of the same general idea.
-
-Research should include publicly available documentation, repositories, demonstrations, technical references and visual material.
-
-ARTEX is a reference point, not a limitation on what Black Glass can become.
-
----
-
-# 2. WHAT BLACK GLASS IS
-
-Black Glass is an intelligent, multi-agent security research and penetration testing environment.
-
-An operator provides an objective and the relevant scope. Black Glass coordinates a collection of specialised AI agents to investigate that objective within its designated environment.
-
-The platform revolves around three fundamental participants:
-
-**The Main Agent**
-
-The primary intelligence and operator-facing interface. It understands the operator's objectives, maintains overall context, communicates with the other agents and provides a unified representation of the investigation.
-
-**The Planning Agent**
-
-The central planning intelligence. It evaluates objectives, establishes investigative priorities, coordinates work and assesses the discoveries returned by other agents.
-
-**Worker Agents**
-
-A variable collection of specialised agents working on independent responsibilities. They share relevant information, communicate with the planning agent and contribute observations, evidence and discoveries to the overall investigation.
-
-The platform should support a variety of different AI models and providers, with different models being assigned to different responsibilities.
-
-Black Glass is intended to create an environment in which multiple AI agents can work together as a coordinated security research team rather than as disconnected model conversations.
-
----
-
-# 3. THE AGENT ENVIRONMENT
-
-Every agent within Black Glass has an individual identity, responsibility, working context and set of available capabilities.
-
-The agents exist within a common project environment but do not necessarily share identical information or permissions.
-
-The operator should have visibility into the responsibilities, activities, communications and progress of every agent.
-
-The environment includes:
-
-- A primary coordinating intelligence.
-- A dedicated planning intelligence.
-- Multiple independently operating workers.
-- Individual agent contexts.
-- Shared project knowledge.
-- Internal agent communication.
-- Task allocation and reassignment.
-- Persistent working history.
-- Individual tool availability.
-- Agent-specific instructions.
-- Model selection and configuration.
-- Continuous coordination and reassessment.
-
-Workers should be able to communicate discoveries, request information, share relevant observations and receive updated objectives.
-
-The Planning Agent should evaluate incoming information and determine its relevance to the wider investigation.
-
-The system should distinguish between proposed observations, established facts, unverified hypotheses and validated findings.
-
-The operator should be able to inspect and understand these relationships.
-
----
-
-# 4. THE SECURITY RESEARCH ENVIRONMENT
-
-Black Glass is fundamentally intended for authorised penetration testing, vulnerability research, application security analysis and security validation.
-
-Its environment is designed around designated testing infrastructure and an isolated laboratory.
-
-The platform should understand the difference between the operator's research material, the designated testing environment and assets that are outside the applicable scope.
-
-Its capabilities encompass:
-
-- Infrastructure discovery.
-- Application analysis.
-- Source-code analysis.
-- Service and configuration assessment.
-- Vulnerability research.
-- Security weakness identification.
-- Finding validation.
-- Evidence collection.
-- Technical reporting.
-- Remediation tracking.
-- Retesting and verification.
-
-The operator should be able to configure the available environment, services, resources and permitted outbound research connectivity.
-
-The laboratory should be capable of hosting applications and services that agents can inspect and validate.
-
-Agent capabilities should correspond to their individual responsibilities and the permissions assigned to them.
-
-An individual agent should not be able to independently redefine its permissions or expand the project's designated testing scope.
-
----
-
-# 5. CONTEXT, INSTRUCTIONS AND TOOL ACCESS
-
-An essential characteristic of Black Glass is the quality of the environment in which its AI agents operate.
-
-Agents should have sufficiently detailed contextual understanding to perform their responsibilities without continuously requiring the operator to restate information.
-
-This includes understanding:
-
-- The overall project.
-- The current objective.
-- The applicable scope.
-- Their individual responsibility.
-- Available tools.
-- Their working environment.
-- Previous discoveries.
-- Relevant agent communications.
-- Existing evidence.
-- Current task progress.
-
-The platform should have a dedicated instruction and context system for its AI participants, including an AGENTS.md-style project instruction framework.
-
-Different agents should have different contextual responsibilities rather than receiving an identical generic instruction set.
-
-Black Glass should support a diverse collection of tools and integrations, including file analysis, source-code inspection, scripting, local test execution, documentation retrieval, web research, evidence handling and compatible external tool integrations.
-
-The available tools and execution capabilities should be visible and understandable to the operator.
-
----
-
-# 6. THE VISUAL DISCOVERY SYSTEM
-
-One of the defining characteristics of Black Glass is its connected visual representation of the entire investigation.
-
-The operator should not have to interpret the platform exclusively through chat messages, terminal output or conventional tables.
-
-The environment should have a comprehensive graph-based visual suite in which discoveries, infrastructure, relationships, tasks and evidence are represented spatially.
-
-### Exploration Graph
-
-The Exploration Graph represents the intellectual progression of an investigation.
-
-It includes objectives, agent activity, intentions, observations, facts, hypotheses, findings, evidence and planning decisions.
-
-The graph should make it possible to follow how a discovery originated, which agent contributed it, what evidence supports it and how it relates to the overall objective.
-
-### Infrastructure Graph
-
-The Infrastructure Graph represents the environment being investigated.
-
-It includes applications, services, containers, networks, endpoints, dependencies, relationships and relevant infrastructure information.
-
-The operator should be able to understand the environment as an interconnected system rather than a disconnected inventory of assets.
-
-### Exploit and Validation Graph
-
-The Exploit and Validation Graph represents potential weaknesses, their affected components, relevant relationships, supporting evidence and validation status.
-
-It should distinguish between suspected issues and confirmed findings.
-
-The graph should make the relationships between weaknesses, their prerequisites, potential impact, evidence and remediation understandable.
-
-### Scope Graph
-
-The Scope Graph visually represents the designated environment and its boundaries.
-
-It should communicate which assets are included, excluded, discovered, examined, validated or awaiting attention.
-
-### Connected Discovery Model
-
-These visualisations should not exist independently.
-
-An observation made by a worker should be capable of becoming part of the wider investigation once assessed by the planning intelligence.
-
-The relevant graph, asset information, evidence references and investigation status should reflect the accepted information.
-
-The operator should be able to follow the progression of these discoveries in real time.
-
----
-
-# 7. THE OPERATOR WHITEBOARD AND SHARED WORKSPACE
-
-Black Glass should have a dedicated interactive workspace.
-
-This is the common environment in which the operator can understand and participate in the investigation.
-
-It encompasses agent activity, discoveries, infrastructure relationships, task progress, evidence, annotations and communications.
-
-The whiteboard should allow the operator to visually explore and interpret the investigation, inspect connected findings, add annotations and communicate additional context.
-
-Agents should contribute relevant structured discoveries to this environment.
-
-The operator should be able to observe the collective work of the agents without having to navigate separate conversations to understand what is happening.
-
-The interface should make it immediately apparent what is being investigated, what has been discovered, what is currently happening and what remains outstanding.
-
----
-
-# 8. AGENT COMMUNICATION AND COORDINATION
-
-Communication between agents is a fundamental part of Black Glass.
-
-It should not be limited to the Main Agent receiving isolated final responses from individual workers.
-
-Agents should exist within a connected working environment in which relevant information can be shared and coordinated.
-
-The system should represent:
-
+- Multiple AI providers and models.
+- Individually configurable agents.
+- Specialised agent responsibilities.
+- Shared project context.
+- Independent working environments.
 - Agent-to-agent communication.
-- Planning instructions.
-- Worker assignments.
-- Discovery submissions.
-- Requests for additional information.
-- Progress updates.
-- Task dependencies.
-- Planning decisions.
-- Execution failures.
-- Operator interventions.
+- Dynamic task allocation.
+- Continuous planning.
+- Persistent investigation history.
+- Configurable tools and integrations.
+- Operator intervention and oversight.
 
-The operator should be able to inspect the internal communication environment and understand how the different agents contribute to the same objective.
+## 2. THE AGENT EXPERIENCE
 
-Agent activity, communication and task status should be represented throughout the interface.
+Agent coordination is the foundation of Black Glass.
 
----
+The primary agent maintains the overall understanding of the project and communicates with the operator.
 
-# 9. EXECUTION RELIABILITY
+The planning agent determines priorities, organises objectives and coordinates the workers.
 
-Black Glass is intended to operate as a persistent, dependable working environment.
+Worker agents independently perform their assigned responsibilities and contribute their discoveries to the wider project.
 
-Failures should be identifiable, recorded and understandable.
+The agents should be capable of exchanging relevant information, requesting additional context, communicating progress and contributing to shared discoveries.
 
-The system should support automatic retries for recoverable upstream failures, with up to five attempts using appropriate variations where applicable.
+Every agent should have an individual identity, context, responsibility and capability profile.
 
-Permission failures, scope violations and other non-recoverable conditions should be reported rather than repeatedly retried.
+The operator should be able to inspect individual agents, their current assignments, communications, activity and contributions.
 
-The operator should be able to inspect failures, their origins, affected agents and the relevant execution history.
+The environment should support a flexible number of workers rather than being restricted to a fixed collection.
 
-Failed operations should not silently disappear or cause the wider investigation to lose its working context.
+## 3. THE INVESTIGATION ENVIRONMENT
 
----
+Black Glass is intended for security research, application assessment, vulnerability investigation and controlled testing.
 
-# 10. MODEL PROVIDERS AND CONFIGURATION
+The operator defines the project objective and supplies a `scope.md` describing the relevant environment.
 
-Black Glass should include a dedicated model-management environment.
+Additional configuration can be available without making an excessive collection of supporting documents mandatory.
 
-The operator should be able to configure multiple LLM providers, input their API credentials, select individual models and assign those models to different participants in the agent environment.
+The application should maintain an understandable representation of the investigation, its objectives, infrastructure, discoveries, evidence and outstanding work.
 
-The platform should accommodate providers such as:
+It should distinguish between observations, hypotheses and verified findings.
 
-- Anthropic.
-- OpenAI.
-- OpenAI-compatible providers.
-- Local model providers.
-- Additional compatible services.
+The environment should provide individual agent capabilities, appropriate project context and clearly visible execution permissions.
 
-Different agent roles should be independently configurable.
+The application should operate within its designated laboratory and project boundaries.
 
-The operator should be able to see which model is assigned to which agent and understand the associated usage.
+## 4. THE CONNECTED VISUAL ENVIRONMENT
 
-Model profiles should represent connection information, model identity, context capabilities, usage, costs and connection status.
+This is one of the most important aspects of Black Glass.
 
-API credentials should remain protected within the application.
+The application must have an interconnected visual system representing the entire investigation.
 
----
+The graphs should be live representations of actual project information, not decorative demonstrations.
 
-# 11. VISUAL IDENTITY AND USER EXPERIENCE
+### Exploration graph
 
-The visual experience is a major component of the Black Glass identity.
+A visual representation of the investigation's progression, including objectives, discoveries, observations, agent assignments, findings and evidence.
 
-The application should feel like a premium, modern desktop web application with a distinct visual personality.
+### Infrastructure graph
 
-**Linear is the primary design reference.**
+An interactive representation of the environment, its applications, services, components, connections and dependencies.
 
-Study its design language, interface density, typography, layouts, spacing, transitions, navigation and interaction patterns.
+### Discovery graph
 
-X and other contemporary web applications are secondary references.
+A representation of related observations, potential weaknesses, validation results, supporting evidence and remediation.
 
-The intention is to create an interface that feels futuristic, refined, animated and exceptionally well composed without becoming visually overwhelming.
+### Scope graph
+
+A visual representation of included resources, excluded resources, current coverage and investigation boundaries.
+
+### Shared whiteboard
+
+An interactive workspace where the operator can inspect relationships, annotate discoveries, organise information and follow the progression of the project.
+
+All visualisations should connect to the same underlying project knowledge.
+
+When a worker contributes a new observation and the planning agent accepts it, the appropriate visual representations should reflect that development.
+
+## 5. THE LIVE OPERATOR WORKSPACE
+
+The operator should have one central environment from which the entire application can be understood and controlled.
+
+This includes:
+
+- Live agent activity.
+- Current assignments.
+- Agent communications.
+- Investigation progress.
+- Connected graphs.
+- Infrastructure.
+- Discoveries.
+- Evidence.
+- Outstanding objectives.
+- Execution history.
+- Model utilisation.
+
+The operator should be able to inspect individual agents, communicate with them, provide additional context and intervene in ongoing work.
+
+The workspace should feel alive, with meaningful updates and responsive interactions.
+
+## 6. TOOL AND MODEL ENVIRONMENT
+
+Black Glass should support a flexible ecosystem of tools and integrations.
+
+The application should allow different agents to have different available capabilities according to their responsibilities.
+
+The operator should have an understandable view of these capabilities and their assigned permissions.
+
+Support configurable model providers, including Anthropic, OpenAI, compatible endpoints and local models.
+
+Each agent should be independently configurable in terms of its assigned model.
+
+Model profiles should retain credentials securely and expose connection status, usage, model information and performance.
+
+The platform should also maintain reliable execution histories, structured error reporting and up to five retries for recoverable failures.
+
+## 7. VISUAL IDENTITY — ABSOLUTE PRIORITY
+
+The visual quality of Black Glass must be exceptional.
+
+Linear is the primary design reference.
+
+Study its interface, navigation, typography, spacing, component design, animations, information density and interaction patterns.
+
+Also examine modern applications such as X and other premium desktop web experiences.
+
+Develop an original visual identity that combines their best characteristics.
 
 ### Dark mode
 
-Dark mode is the primary visual identity.
+Dark mode is the foundation of Black Glass.
 
-It should feel comfortable during extended working sessions.
+It should be sophisticated, comfortable and restrained.
 
-Its visual language should include:
+Use deep charcoal surfaces, subtle borders, refined typography, carefully layered panels and controlled accent colours.
 
-- Deep charcoal surfaces.
-- Restrained accent colours.
-- Refined typography.
-- Carefully layered panels.
-- Subtle borders.
-- Sophisticated graph visualisation.
-- Clear activity indicators.
-- Excellent readability.
-- Consistent spacing.
-
-Avoid excessive glowing effects, overly saturated colours and unnecessary decorative elements.
+The interface should feel futuristic without relying on excessive neon, glowing borders or unnecessary gradients.
 
 ### Light mode
 
-Light mode should have its own considered visual identity.
+Light mode must be independently designed and equally polished.
 
-It should feel clean, contemporary and technically sophisticated, with a carefully composed visual hierarchy.
+It should feel clean, spacious and contemporary.
 
-### Motion and animation
+### Motion
 
-Motion is an important part of the product experience.
+Animation should be an integral part of the experience.
 
-The application should have refined transitions, responsive interactions, live graph changes, animated agent states, node connections, activity updates and contextual interface feedback.
+The interface should have refined transitions, responsive controls, live activity indicators, animated graph updates, agent status changes, interactive nodes and smooth navigation.
 
-Research modern motion design and animation practices.
+Every animation should contribute to the feeling of a living, interconnected application.
 
-Animations should make the application feel alive and responsive while preserving readability and comfort.
+### Overall aesthetic
 
-The overall design should feel cohesive across every part of the platform.
+The result should feel like an expensive, professionally designed software product.
 
----
+Avoid generic dashboards, conventional AI chat layouts, excessive cards and unnecessary visual clutter.
 
-# 12. WINDOWS APPLICATION AND DOCKER ENVIRONMENT
+The visualisation environment deserves particular attention.
 
-Black Glass is intended for Windows 11.
+The graphs, whiteboards and connected workspace should be some of the most impressive aspects of the entire application.
 
-The application should be hosted through Docker and operate as a locally accessible web-based desktop experience.
+## 8. WINDOWS APPLICATION
 
-Its environment should support:
+Black Glass is intended for Windows 11 and should be hosted locally through Docker.
 
-- The main application.
-- Agent orchestration.
-- Model integrations.
-- Worker environments.
-- Laboratory applications.
-- Persistent project data.
-- Task history.
-- Evidence storage.
-- Application configuration.
+The completed experience should be accessible through a polished browser-based interface.
 
-The operator should be able to launch, stop, monitor and manage the platform through an understandable Windows experience.
+Projects, configurations, agent histories, graphs, discoveries and evidence should persist between sessions.
 
-Important project information, model configuration, task history, findings and evidence should persist between application sessions.
+The environment should be manageable through a straightforward Windows startup and shutdown experience.
 
-The platform should remain usable as the number of agents, tasks, discoveries and visual relationships grows.
+The application should remain responsive as the number of agents, tasks and graph relationships increases.
 
----
+## 9. YOUR OBJECTIVE
 
-# 13. THE FINISHED BLACK GLASS EXPERIENCE
+Research ARTEX thoroughly enough to understand what makes it effective.
 
-The intended finished product is a single unified environment with the following characteristics:
+Use that understanding as the foundation for Black Glass.
 
-**Intelligence:** Multiple specialised AI agents working towards shared objectives.
+The resulting product should retain the fundamental ideas of ARTEX while delivering a substantially more sophisticated experience.
 
-**Coordination:** A central planning and communication environment connecting the agents.
+Do not unnecessarily constrain the product to ARTEX's existing limitations.
 
-**Context:** Individually maintained agent instructions, working information and capabilities.
+Do not treat the original design as an unchangeable template.
 
-**Security:** A designated laboratory environment with clearly defined scope and execution permissions.
+Develop the product identity, capabilities and user experience into something substantially more ambitious.
 
-**Research:** Application, infrastructure and vulnerability research capabilities.
+You have discretion over the engineering decisions, architecture, technologies and implementation details.
 
-**Discovery:** Interconnected graphs representing infrastructure, investigation and findings.
+The finished application must be functional rather than a collection of static screens or demonstrations.
 
-**Visualisation:** An interactive whiteboard and live operator workspace.
-
-**Model flexibility:** Multiple configurable LLM providers and agent-specific model assignments.
-
-**Reliability:** Persistent task state, recoverable failures and comprehensive activity history.
-
-**Presentation:** An exceptionally refined dark and light visual experience inspired by modern premium software.
-
-**Deployment:** A fully operational Windows-compatible application hosted through Docker.
-
----
-
-# 14. PROJECT EXPECTATION
-
-Black Glass is the product being created, not simply a theoretical architecture.
-
-The objective is to produce a complete, functional application whose interface, agent environment, visualisations and underlying services represent the product described above.
-
-The final experience should feel like an advanced security research command environment in which an operator coordinates an intelligent team of specialised AI agents.
-
-It should be visually compelling, technically mature, extensible and capable of supporting increasingly complex research projects.
-
-The research into ARTEX establishes the conceptual foundation. Black Glass is the independent product that emerges from that research.
-
-The defining ambition is to create an environment in which the entire security research process, its participating intelligence, its discoveries, its infrastructure and its evidence are represented within one connected, living workspace.
+**The most important outcome is Black Glass itself: an exceptionally designed, highly capable, interconnected multi-agent research environment that makes ARTEX feel like an earlier generation of the same idea.**
